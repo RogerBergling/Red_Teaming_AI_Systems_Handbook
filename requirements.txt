@@ -3,4 +3,4 @@
 # Last verified against OSV/PyPI on 2026-10-31.
 weasyprint==70.0
 beautifulsoup4==4.15.0
-markdownify==1.2.3
+markdownify==1.2.4
