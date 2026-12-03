@@ -1,3 +1,5 @@
+> **Live demos and hosted apps:** <https://blog.bergling.net/apps/>
+
 # Red Teaming AI Systems — A Practitioner's Course Handbook
 
 A hands-on red team curriculum for LLMs, autonomous agents, RAG pipelines, MCP tooling and the infrastructure that runs them.
